@@ -24,6 +24,7 @@ o	css folder
 
 
 **How it works**
+
 •	After installing the plugin, Conflict of Interest is hooked in the left column with the dashboard and others tools. 
 
 •	Conflict of Interest plugin bypasses the themes default single.php template file and loads it’s own templates for “Conflict” custom post types.
